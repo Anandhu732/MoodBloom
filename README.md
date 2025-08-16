@@ -9,12 +9,14 @@ A beautiful and comprehensive mobile app that helps users track their daily mood
 ## 🚀 Quick Start
 
 ### Prerequisites
+
 - Node.js (v16 or higher)
 - npm or yarn
 - Expo CLI: `npm install -g @expo/cli`
 - For APK builds: `npm install -g eas-cli`
 
 ### Installation
+
 ```bash
 # Clone the repository
 git clone <your-repo-url>
@@ -32,6 +34,7 @@ npx expo start
 ```
 
 ### Building APK
+
 ```bash
 # Login to Expo
 eas login
@@ -41,6 +44,7 @@ eas build --platform android
 ```
 
 ## 🛠️ Tech Stack
+
 - **Frontend**: React Native + Expo SDK 53
 - **Backend**: Supabase (PostgreSQL + Auth)
 - **Navigation**: React Navigation v6
@@ -51,24 +55,28 @@ eas build --platform android
 ## ✨ Features
 
 ### 🎯 Core Features
+
 - **Mood Tracking**: Emoji-based mood selection with intensity levels
 - **AI Reflections**: Personalized motivational messages based on mood
 - **Wellness Insights**: Track mood trends and patterns over time
 - **Personalized Experience**: Gender and relationship-based feature adaptation
 
 ### 🎨 Design & Theme
+
 - **Soft Light Pink & White Theme**: Calming and gentle color scheme
 - **Animated Emojis**: High-quality, subtle animations for mood tracking
 - **Modern UI**: Clean, minimal design with beautiful gradients
 - **Responsive Design**: Optimized for all screen sizes
 
 ### 🚀 User Flow
+
 1. **Welcome Screen**: Beautiful introduction with app features
 2. **User Setup**: Name, gender, and relationship status collection
 3. **Mood Tracking**: Daily mood logging with AI reflections
 4. **Personalized Features**: Conditional features based on user profile
 
 ### 📱 Platform Support
+
 - iOS (iPhone & iPad)
 - Android
 - Web (coming soon)
@@ -88,6 +96,7 @@ eas build --platform android
 ## 📦 Installation
 
 ### Prerequisites
+
 - Node.js (v16 or higher)
 - npm or yarn
 - Expo CLI
@@ -97,27 +106,32 @@ eas build --platform android
 ### Setup Instructions
 
 1. **Clone the repository**
+
    ```bash
    git clone <repository-url>
    cd MoodBloom
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
    ```
 
 3. **Configure Supabase (Optional)**
+
    - Create a Supabase project at [supabase.com](https://supabase.com)
    - Update `src/services/supabase.ts` with your project URL and anon key
    - Set up the database tables (see Database Schema below)
 
 4. **Start the development server**
+
    ```bash
    npm start
    ```
 
 5. **Run on device/simulator**
+
    ```bash
    # iOS
    npm run ios
@@ -132,6 +146,7 @@ eas build --platform android
 ## 🗄 Database Schema
 
 ### Users Table
+
 ```sql
 CREATE TABLE users (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
@@ -144,6 +159,7 @@ CREATE TABLE users (
 ```
 
 ### Mood Entries Table
+
 ```sql
 CREATE TABLE mood_entries (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
@@ -159,6 +175,7 @@ CREATE TABLE mood_entries (
 ```
 
 ### Fitness Entries Table
+
 ```sql
 CREATE TABLE fitness_entries (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
@@ -172,6 +189,7 @@ CREATE TABLE fitness_entries (
 ```
 
 ### Period Entries Table
+
 ```sql
 CREATE TABLE period_entries (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
@@ -185,6 +203,7 @@ CREATE TABLE period_entries (
 ```
 
 ### AI Reflections Table
+
 ```sql
 CREATE TABLE ai_reflections (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
@@ -229,29 +248,31 @@ MoodBloom/
 ## 🎨 Customization
 
 ### Theme Colors
+
 Update `src/constants/theme.ts` to customize the app's color scheme:
 
 ```typescript
 export const COLORS = {
-  primary: '#FFE5F1',        // Main pink color
-  secondary: '#FF69B4',      // Accent pink
-  background: '#FFFFFF',     // Background white
+  primary: "#FFE5F1", // Main pink color
+  secondary: "#FF69B4", // Accent pink
+  background: "#FFFFFF", // Background white
   // ... more colors
 };
 ```
 
 ### Mood Types
+
 Add or modify mood types in `src/constants/moodData.ts`:
 
 ```typescript
 export const MOOD_DATA = {
-  'new-mood': {
-    type: 'new-mood',
-    emoji: '😊',
-    label: 'New Mood',
-    description: 'Description here',
-    color: '#COLOR_CODE',
-    animation: 'bounce',
+  "new-mood": {
+    type: "new-mood",
+    emoji: "😊",
+    label: "New Mood",
+    description: "Description here",
+    color: "#COLOR_CODE",
+    animation: "bounce",
   },
   // ... existing moods
 };
@@ -260,6 +281,7 @@ export const MOOD_DATA = {
 ## 🚀 Deployment
 
 ### Expo Build
+
 ```bash
 # Build for iOS
 expo build:ios
@@ -269,6 +291,7 @@ expo build:android
 ```
 
 ### EAS Build (Recommended)
+
 ```bash
 # Install EAS CLI
 npm install -g @expo/eas-cli
