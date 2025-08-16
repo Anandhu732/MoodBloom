@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "MoodBloom",
+    "slug": "moodbloom",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/icons/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./src/assets/icons/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFE5F1"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCalendarsUsageDescription": "This app uses calendar access to help track wellness activities and periods.",
+        "NSHealthShareUsageDescription": "This app uses health data to track fitness and wellness metrics."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/icons/icon.png",
+        "backgroundColor": "#FFE5F1"
+      },
+      "package": "com.moodbloom.wellness",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./src/assets/icons/favicon.png"
+    },
+    "plugins": [],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
+    }
+  }
+}
