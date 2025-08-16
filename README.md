@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="src/assets/icons/icon.png" alt="MoodBloom Icon" width="120" height="120" />
+</div>
+
 # 🌸 MoodBloom – Mind & Wellness Tracker
 
 A beautiful and comprehensive mobile app that helps users track their daily moods, monitor wellness patterns, and receive AI-driven reflections. Built with React Native and Expo for cross-platform compatibility.
